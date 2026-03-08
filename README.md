@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi 👋, I'm Vinish
 
-<!--
-**vinish03/vinish03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 MERN Stack Developer  
+🚀 Passionate about building full stack web applications  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured Project
+
+### MERN Ecommerce Store
+
+Full stack ecommerce web application built using the MERN stack.
+
+🔗 Live Website  
+https://mern-ecommerce-store-ten.vercel.app
+
+🔗 GitHub Repository  
+https://github.com/vinish03/mern-ecommerce-store
+
+---
+
+## 🛠 Tech Stack
+
+Frontend  
+React.js, Vite, Tailwind CSS  
+
+Backend  
+Node.js, Express.js  
+
+Database  
+MongoDB  
+
+Tools  
+Git, GitHub, Vercel  
+
+---
+
+## 📫 Connect With Me
+
+GitHub  
+https://github.com/vinish03
